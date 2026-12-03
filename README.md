@@ -2,7 +2,7 @@
 
 _Objective_: to solve the Neetcode 150 as drills for algorithmic problem solving for interviews, and for when I do COMP3821 and possibly get involved with competitive programming; and coding/reasoning skills I need for doing systems programming. 
 
-(I have to say, in 2026 this seems rather quaint and old-fashioned to code by hand but I think even if I _were_ to get a LLM to generate code, I'd still need some way of quickly tellng if it was wrong, right? )
+> I have to say, in 2026 this seems rather quaint and old-fashioned to code by hand but I think even if I _were_ to get a LLM to generate code, I'd still need some way of quickly telling if it was wrong, right? 
 
 Main skills I am trying to drill 
 1. Knowhow + heuristics of coming up with something that _might_ work. 
