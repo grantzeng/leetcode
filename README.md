@@ -1,14 +1,26 @@
 # `leetcode`
 
-_Objective_: to solve the Neetcode 150 as drills for algorithmic problem solving for interviews, and for when I do COMP3821 and possibly get involved with competitive programming, and as just basic skills I need for doing systems programming. It's something that's bottlenecking my ability to do things at the moment, I feel it. 
+_Objective_: to solve the Neetcode 150 as drills for algorithmic problem solving for interviews, and for when I do COMP3821 and possibly get involved with competitive programming; and coding/reasoning skills I need for doing systems programming. 
 
-There's two skills I'm trying to drill here
+(I have to say, in 2026 this seems rather quaint and old-fashioned to code by hand but I think even if I _were_ to get a LLM to generate code, I'd still need some way of quickly tellng if it was wrong, right? )
+
+Main skills I am trying to drill 
 1. Knowhow + heuristics of coming up with something that _might_ work. 
 2. Can you prove your algorithm's correctness? 
-3. (Eventually we need to move on to knowing about C++/implementation on hardware, but this is a separate issue)
+3. (Eventually we need to move on to knowing about C++/implementation on hardware, but this is a separate issue, so I am just doing things in Python)
 
 We'll come back to the original list. 
 
+(See also separate document for recurring list of cutlery I find myself thinking about when solving these problems)
+
 # Week 1: Sliding window 
 
+| Problem | How to solve it | How to prove it | Timing | 
+| --- | --- | --- | --- |
+| `https://leetcode.com/problems/longest-repeating-character-replacement/description/`| Greedily try to extend the window to `s[i:j+1]`, without violating the invariant on it. If adding `s[j]`, then the naive greedy solution is just to keep evicting at `i` until the invariant is recovered. The invariant is that the window only requires $\leq k$ replacements. | `TODO: It's not apparent to me why this works` | ? |
 
+
+### General comments 
+I think some of this is actually a greedy algorithm. 
+
+You'll probably want to think about invariants you maintain on the window. 
