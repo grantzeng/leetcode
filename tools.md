@@ -5,15 +5,18 @@
 
 ### Teaspoons
 
+If it's an array, can you solve it in a single pass?
+
 Designing loop invariants, maintaining loop invariants
 - Classic problem is looking at binary search and how tricky it is to actually get right.
 
 Trace your code on a small example 
 - (I _know_ you don't like doing this and wish for some theoretical hammer to crack a problem but this is _useful_)
 - You want examples that are **simple, yet characteristic** i.e. on some input space, you have some representative inputs of the equivalance classes of inputs. 
-- Everyone hates thinking about edge cases. (My mind tends to want to define them out of existence in the first place)
+- I guess this also reminds me of QuickCheck in Haskell where it tries to find a smallest possible input that demonstrates what went wrong? 
 
-If it's an array, can you solve it in a single pass?
+Everyone hates thinking about edge cases. My mind tends to want to define them out of existence in the first place
+- Can you _write_ your code, s.t. you don't _have_ to make exceptions for edge cases. 
 
 
 ### Hammers 
@@ -24,7 +27,17 @@ Try a greedy algorithm first, try the dumbest algorithm you can think of
 If's dynamic programming: `SRTBOT` 
 - Typically I find myself having to design the top-down program first, before getting the faster bottom up (faster bottom up is just solving the problems in topological sorted order on the dependency graph of subproblems)
 
+`TODO: add more patterns`
 
+### Start with a correct but bad/inefficient algorithm, then improve it. 
 
-### Data structure tricks
+For the bruteforce solution, combinatorics I find quite helpful to enumerate the search space. Since $\displaystyle \binom{n}{k} = \Theta(n^k)$ this also show just _how bad_ problems are when you try to bruteforce. 
+> - This being said, I have heard that in operations research where you have mathematical programs, often this doesn't really matter as long as your input size is "small enough" to beat the combinatorial explosion. 
+> - A mathematical program is like the OG bruteforce solution? e.g. SSSP could be solved as a LP, but Dijkstra is faster, obviously.  
+
+### Data structures
 If you have a frequency table use either `collections.Counter` or if only 26 letters, you can just use an array of size 26 (so it's `O(1)` in size)
+
+
+### Traversal tricks
+If you are trying to traverse a grid, thinking of this in terms of a vector often helps r e.g. adding a vector `(dx, dy)` to current position `(x, y)` helps.  
