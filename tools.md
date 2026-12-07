@@ -33,6 +33,14 @@ If's dynamic programming: `SRTBOT`
 
 `TODO: add more patterns`
 
+### Reasoning about loop indexing 
+Ideally, you would try to find an abstraction that lets you avoid having to do this by hand, because it's very error prone. (e.g. in C++, you have STL algorithms, or in Python you have some functional programming constructs). 
+
+Unfortunately, sometimes you can't. 
+
+`TODO: Look up how to reason about indexing to get it correct and make notes here`
+
+
 ### Other showerthoughts 
 
 Start with a correct but bad/inefficient algorithm, then improve it. 

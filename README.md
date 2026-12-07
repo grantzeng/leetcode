@@ -17,10 +17,12 @@ We'll come back to the original list.
 
 | Problem | How to solve it | How to prove it | Timing | 
 | --- | --- | --- | --- |
-| `https://leetcode.com/problems/longest-repeating-character-replacement/description/`| Greedily try to extend the window to `s[i:j+1]`, without violating the invariant on it. <br><br>If adding `s[j]`, then the naive greedy solution is just to keep evicting at `i` until the invariant is recovered. <br><br> The invariant is that the window only requires $\leq k$ replacements. | `TODO: It's not apparent to me why this works` | ? |
+| `https://leetcode.com/problems/longest-repeating-character-replacement/description/`| Greedily try to extend the window to `s[i:j+1]`, without violating the invariant on it. <br><br>If adding `s[j]`, then the naive greedy solution is just to keep evicting at `i` until the invariant is recovered. <br><br> The invariant is that the window only requires $\leq k$ replacements. (EDIT: this is not greedy, you are bruteforcing endpoints) | `TODO: It's not apparent to me why this works` | ? |
+|https://leetcode.com/problems/permutation-in-string/description/| Test every window end point. $O(1)$ hashtable trick with a `[0] * 26` array and using `ord()`||First pass incorrect algorithm: ~50mins (ran into indexing issues)| 
 
 
 ### General comments 
-I think some of this is actually a greedy algorithm. 
+~~I think some of this is actually a greedy algorithm.~~ It's not really greedy. What you're often doing is bruteforcing every possible window end, so this turns out to be $O(n)$ because there are $n$ end points. (Oddly enough this is actually how the proofs of correctness work)
+
 
 You'll probably want to think about invariants you maintain on the window. 
