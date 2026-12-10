@@ -12,21 +12,23 @@ class Solution:
 
         count, seen = [0] * 26, [0] * 26
     
-        hash = lambda ch: ord(ch) - ord('a')
+        idx = lambda ch: ord(ch) - ord('a')
 
         # Load target string table
-        for ch in s1: count[hash(ch)] += 1
+        for ch in s1: 
+            count[idx(ch)] += 1
         
         # Load window table
-        for ch in s2[:n]: seen[hash(ch)] += 1 
+        for ch in s2[:n]: 
+            seen[idx(ch)] += 1 
         
         for i in range(n, m): 
             if count == seen: 
                 return True
             
             # Otherwise update table 
-            seen[hash(s2[i-n])] -= 1
-            seen[hash(s2[i])] += 1
+            seen[idx(s2[i-n])] -= 1
+            seen[idx(s2[i])] += 1
         
             
         if count == seen: 
